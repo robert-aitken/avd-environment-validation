@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Generated validation evidence
+avd_test_results_*.csv
+avd_test_log_*.txt
+
+# Windows / editor noise
+Thumbs.db
+Desktop.ini
+.vscode/

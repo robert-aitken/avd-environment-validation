@@ -1,0 +1,5 @@
+RunTimestamp,EnvironmentLabel,RunBy,ComputerName,Category,CheckName,Status,Details,ManualTestRequired,Url,WorkingDirectory,ExecutablePath,TimeoutSeconds,CommandOutput,SortOrder,TestedBy,ManualResult,Comments
+2026-01-01 09:00:00,Example AVD Desktop,example.user,AVD-EXAMPLE-01,System,Timezone,PASS,GMT Standard Time,No,,,,0,,1,,,
+2026-01-01 09:00:00,Example AVD Desktop,example.user,AVD-EXAMPLE-01,File System,C:\Users\example.user\Documents path visible,PASS,C:\Users\example.user\Documents exists,No,,,,0,,2,,,
+2026-01-01 09:00:00,Example AVD Desktop,example.user,AVD-EXAMPLE-01,Command Line,whoami command works,PASS,EXAMPLE\example.user,No,,,C:\Windows\System32\whoami.exe,30,EXAMPLE\example.user,3,,,
+2026-01-01 09:00:00,Example AVD Desktop,example.user,AVD-EXAMPLE-01,Manual Checks,Can sign into Teams,MANUAL,Open Microsoft Teams and confirm sign-in works,Yes,,,,0,,4,,,

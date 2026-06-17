@@ -1,0 +1,33 @@
+Windows PowerShell transcript start
+Log file started: C:\Users\example.user\Documents\avd_test_log_20260101_090000.txt
+
+Expected paths and run context
+Environment label: Example AVD Desktop
+Run by: example.user
+Computer name: AVD-EXAMPLE-01
+Output folder: C:\Users\example.user\Documents
+PASS Expecting required path at: C:\Users\example.user\Documents
+PASS Expecting required path at: C:\Users\example.user\Downloads
+
+Testing Recycle Bin for profile files
+Test file: C:\Users\example.user\Documents\avd_recycle_bin_test_20260101_090000.txt
+PASS: Test file was moved to Recycle Bin
+
+Running: whoami
+Timeout seconds: 30
+Executable path: C:\Windows\System32\whoami.exe
+EXAMPLE\example.user
+
+AVD validation complete
+Environment label: Example AVD Desktop
+Run timestamp: 2026-01-01 09:00:00
+Run by: example.user
+Computer name: AVD-EXAMPLE-01
+
+FAIL: 0
+PASS: 11
+MANUAL: 3
+
+CSV exported to: C:\Users\example.user\Documents\avd_test_results_20260101_090000.csv
+Log file exported to: C:\Users\example.user\Documents\avd_test_log_20260101_090000.txt
+Windows PowerShell transcript end
